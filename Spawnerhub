@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/v4fjNArO9s6aD85K/raw", true))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/mazy-jtm/Spawnersab/refs/heads/main/Spawnerinput", true))()
